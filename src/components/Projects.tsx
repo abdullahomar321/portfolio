@@ -53,7 +53,7 @@ const projects: Project[] = [
     category: 'Customer Care',
     description: 'Blue Collar worker delivery service',
     longDescription:
-      'Kaamyab allows users to order blue collar workers from home, request services and pay workers online without leaving their home.'
+      'Kaamyab allows users to order blue collar workers from home, request services and pay workers online without leaving their home.',
     stack: ['Flutter', 'Node JS', 'SupaBase'],
     github: 'https://github.com/abdullahomar321',
   },
